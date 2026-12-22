@@ -1,0 +1,2 @@
+nmrglue
+matplotlib
