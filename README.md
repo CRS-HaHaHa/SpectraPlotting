@@ -11,7 +11,7 @@ This project was designed to solve a real problem of mine in the lab: creating t
 ## VIDEO DEMO
 
 
-https://github.com/user-attachments/assets/564f550b-44bf-484f-9256-b5c89e555654
+https://github.com/user-attachments/assets/f802a1a0-edab-4c16-8034-38748ad383dd
 
 
 
